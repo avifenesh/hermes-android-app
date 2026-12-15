@@ -548,8 +548,8 @@
         <item quantity="one">%1$d Entscheidung braucht dich, %2$d neu</item>
         <item quantity="other">%1$d Entscheidungen brauchen dich, %2$d neu</item>
     </plurals>
-    <string name="me_skills">Skills &amp; Plugins</string>
-    <string name="me_skills_sub">Skills, Plugins und MCP-Server ein- oder ausschalten</string>
+    <string name="me_plugins">Plugins &amp; MCP</string>
+    <string name="me_plugins_sub">Plugins und MCP-Server ein- oder ausschalten</string>
     <string name="me_memory">Gedächtnis</string>
     <string name="me_memory_sub">Was %1$s über dich weiß</string>
     <string name="me_usage">Nutzung</string>
@@ -858,29 +858,13 @@
     <string name="settings_nothing_matches">Keine Treffer</string>
     <string name="settings_try_another">Versuche ein anderes Wort oder eine andere Kategorie.</string>
 
-    <!-- ===== Skills & plugins screen ===== -->
-    <string name="ext_title">Skills &amp; Plugins</string>
+    <!-- ===== Plugins and MCP screen ===== -->
+    <string name="ext_title">Plugins &amp; MCP</string>
     <string name="ext_subtitle">Was %1$s nutzen kann</string>
     <string name="ext_open_hub">Hub</string>
-    <string name="ext_tab_skills">Skills</string>
     <string name="ext_tab_plugins">Plugins</string>
 
-    <!-- ===== Skills tab and skill page ===== -->
-    <string name="skills_category_general">allgemein</string>
-    <string name="skills_search_hint">Skills suchen</string>
-    <string name="skills_filter_all">Alle %1$d</string>
-    <string name="skills_filter_off">Aus %1$d</string>
-    <string name="skills_filter_agent">Von %1$s erstellt</string>
-    <string name="skills_filter_hub">Hub</string>
-    <string name="skills_filter_bundled">Mitgeliefert</string>
-    <string name="skills_toggle_note">Umschalten gilt für neue Chats. Laufende Chats behalten ihre Skill-Liste, damit der Prompt-Cache erhalten bleibt.</string>
-    <string name="skills_empty_title">Keine Skills installiert</string>
-    <string name="skills_empty_sub">Durchsuche den Hub, um Skills hinzuzufügen.</string>
-    <string name="skills_no_match">Keine passenden Skills</string>
-    <string name="skills_no_match_sub">Versuche ein anderes Wort oder einen anderen Filter.</string>
-    <string name="skills_locked_plugin">Plugin</string>
-    <string name="skills_always_on">immer an</string>
-    <string name="skills_cant_turn_off">%1$s kann nicht ausgeschaltet werden</string>
+    <!-- ===== Skill page ===== -->
     <string name="skills_needs_setup">Einrichtung nötig: %1$s</string>
 
     <!-- ===== Plugins tab ===== -->

@@ -617,10 +617,10 @@ fun AllSettingsScreen() {
     }
 }
 
-// ---------------------------------------------------------------- skills, plugins, MCP
+// ---------------------------------------------------------------- plugins and MCP
 @Composable
 fun ExtScreen() {
-    var tab by remember { mutableStateOf("skills") }
+    var tab by remember { mutableStateOf("plugins") }
     Column(Modifier.fillMaxSize()) {
         TopBar(stringResource(R.string.ext_title), stringResource(R.string.ext_subtitle, bidiIsolate(agentName()))) {
             Text(stringResource(R.string.ext_open_hub), style = sans(14f, 600, P.acct), modifier = Modifier.clip(RoundedCornerShape(12.dp)).background(P.accd)
@@ -628,85 +628,14 @@ fun ExtScreen() {
             Spacer(Modifier.width(8.dp))
         }
         Row(Modifier.padding(horizontal = 16.dp, vertical = 10.dp)) {
-            Seg(listOf("skills" to stringResource(R.string.ext_tab_skills), "plugins" to stringResource(R.string.ext_tab_plugins), "mcp" to "MCP"), tab) { tab = it }
+            Seg(listOf("plugins" to stringResource(R.string.ext_tab_plugins), "mcp" to "MCP"), tab) { tab = it }
         }
         Box(Modifier.weight(1f)) {
             when (tab) {
-                "plugins" -> PluginsTab()
                 "mcp" -> McpTab()
-                else -> SkillsTab()
+                else -> PluginsTab()
             }
         }
-    }
-}
-
-@Composable
-fun SkillsTab() {
-    val p = P
-    val co = rememberCoroutineScope()
-    var skills by remember { mutableStateOf<List<JSONObject>?>(null) }
-    var err by remember { mutableStateOf<String?>(null) }
-    var q by remember { mutableStateOf("") }
-    var filter by remember { mutableStateOf("all") }
-    val on = remember { mutableStateMapOf<String, Boolean>() }
-    var rk by remember { mutableStateOf(0) }
-    LaunchedEffect(rk) { runCatching { skills = Api.get("/v1/skills").optJSONArray("skills").objs() }.onFailure { err = it.message } }
-    val all = skills.orEmpty()
-    fun enabled(s: JSONObject) = on[s.str("name")] ?: s.optBoolean("enabled", true)
-    val list = all.filter { s ->
-        (when (filter) { "off" -> !enabled(s); "agent" -> s.str("provenance") == "agent"; "hub" -> s.str("provenance") == "hub"; "bundled" -> s.str("provenance") == "bundled"; else -> true }) &&
-            (q.isBlank() || s.str("name").contains(q.trim(), true) || s.str("description").contains(q.trim(), true))
-    }
-    val general = stringResource(R.string.skills_category_general)
-    val groups = list.groupBy { it.str("category").ifBlank { general } }.toSortedMap()
-    LazyColumn(Modifier.fillMaxSize()) {
-        item {
-            InputBox(q, { q = it }, stringResource(R.string.skills_search_hint), Modifier.fillMaxWidth().padding(horizontal = 16.dp, vertical = 4.dp), maxLines = 1)
-            Row(Modifier.horizontalScroll(rememberScrollState()).padding(horizontal = 16.dp, vertical = 8.dp), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                Chip(stringResource(R.string.skills_filter_all, all.size), filter == "all") { filter = "all" }
-                Chip(stringResource(R.string.skills_filter_off, all.count { !enabled(it) }), filter == "off") { filter = "off" }
-                Chip(stringResource(R.string.skills_filter_agent, bidiIsolate(agentName())), filter == "agent") { filter = "agent" }
-                Chip(stringResource(R.string.skills_filter_hub), filter == "hub") { filter = "hub" }
-                Chip(stringResource(R.string.skills_filter_bundled), filter == "bundled") { filter = "bundled" }
-            }
-            Text(stringResource(R.string.skills_toggle_note), style = sans(12.5f, 400, p.dim, 17f),
-                modifier = Modifier.padding(horizontal = 20.dp, vertical = 2.dp))
-        }
-        if (skills == null) item { if (err != null) ErrorPanel(err!!, content = true) { err = null; rk++ } else Skeleton(6) }
-        else if (list.isEmpty()) item {
-            Empty(if (all.isEmpty()) stringResource(R.string.skills_empty_title) else stringResource(R.string.skills_no_match),
-                if (all.isEmpty()) stringResource(R.string.skills_empty_sub) else stringResource(R.string.skills_no_match_sub))
-        }
-        groups.forEach { (cat, l) ->
-            item { Section(bidiIsolate(cat), Fmt.int(l.size)) }
-            items(l) { s ->
-                val name = s.str("name")
-                val en = enabled(s)
-                Row(Modifier.fillMaxWidth().clickable { Ui.push(Route.SkillR(name)) }.padding(start = 20.dp, end = 12.dp, top = 9.dp, bottom = 9.dp),
-                    verticalAlignment = Alignment.CenterVertically) {
-                    Column(Modifier.weight(1f)) {
-                        Row(verticalAlignment = Alignment.CenterVertically) {
-                            Text(name, style = sans(15f, 600, if (en) p.tx else p.mu).content(), maxLines = 1, overflow = TextOverflow.Ellipsis, modifier = Modifier.weight(1f, fill = false))
-                            val prov = s.str("provenance")
-                            if (prov != "bundled") { Spacer(Modifier.width(6.dp)); Pill(if (prov == "agent") agentName().lowercase() else prov, if (prov == "agent") p.acct else p.tx2, if (prov == "agent") p.accd else p.s3, content = true) }
-                            if (s.optInt("usage") > 0) { Spacer(Modifier.width(6.dp)); Text(Fmt.int(s.optInt("usage")) + "×", style = mono(11f, 500, p.dim)) }
-                        }
-                        Text(s.str("description"), style = sans(13f, 400, p.mu, 18f).contentLine(), maxLines = 2, overflow = TextOverflow.Ellipsis, modifier = Modifier.fillMaxWidth())
-                    }
-                    Spacer(Modifier.width(8.dp))
-                    if (s.optBoolean("locked")) Text(if (s.str("provenance") == "plugin") stringResource(R.string.skills_locked_plugin) else stringResource(R.string.skills_always_on), style = mono(11.5f, 500, p.mu), modifier = Modifier.padding(end = 8.dp))
-                    else Toggle(en, { v ->
-                        on[name] = v
-                        co.launch {
-                            runCatching { Api.post("/v1/skills/toggle", JSONObject().put("name", name).put("enabled", v)) }
-                                .onSuccess { r -> on[name] = r.optBoolean("enabled", v); if (r.optBoolean("enabled", v) != v) Ui.say(R.string.skills_cant_turn_off, name) }
-                                .onFailure { on[name] = !v; Ui.say(it.message) }
-                        }
-                    })
-                }
-            }
-        }
-        item { Spacer(Modifier.height(30.dp)) }
     }
 }
 

@@ -532,8 +532,8 @@
         <item quantity="two">שתי החלטות מחכות לך (חדשות: %2$d)</item>
         <item quantity="other">%1$d החלטות מחכות לך (חדשות: %2$d)</item>
     </plurals>
-    <string name="me_skills">מיומנויות ותוספים</string>
-    <string name="me_skills_sub">הפעלה וכיבוי של מיומנויות, תוספים ושרתי MCP</string>
+    <string name="me_plugins">תוספים ושרתי MCP</string>
+    <string name="me_plugins_sub">הפעלה וכיבוי של תוספים ושרתי MCP</string>
     <string name="me_memory">זיכרון</string>
     <string name="me_memory_sub">מה %1$s זוכר עליך</string>
     <string name="me_usage">שימוש</string>
@@ -840,27 +840,11 @@
     <string name="settings_nothing_matches">אין התאמות</string>
     <string name="settings_try_another">אפשר לנסות מילה או קטגוריה אחרת.</string>
 
-    <string name="ext_title">מיומנויות ותוספים</string>
+    <string name="ext_title">תוספים ושרתי MCP</string>
     <string name="ext_subtitle">מה עומד לרשות %1$s</string>
     <string name="ext_open_hub">מרכז</string>
-    <string name="ext_tab_skills">מיומנויות</string>
     <string name="ext_tab_plugins">תוספים</string>
 
-    <string name="skills_category_general">כללי</string>
-    <string name="skills_search_hint">חיפוש מיומנויות</string>
-    <string name="skills_filter_all">הכול %1$d</string>
-    <string name="skills_filter_off">כבויות %1$d</string>
-    <string name="skills_filter_agent">נוצרו על ידי %1$s</string>
-    <string name="skills_filter_hub">מהמרכז</string>
-    <string name="skills_filter_bundled">מובנות</string>
-    <string name="skills_toggle_note">השינויים חלים על צ\'אטים חדשים. צ\'אטים פעילים שומרים על רשימת המיומנויות שלהם, כדי שמטמון הפרומפט יישמר.</string>
-    <string name="skills_empty_title">לא הותקנו מיומנויות</string>
-    <string name="skills_empty_sub">אפשר להוסיף מיומנויות מהמרכז.</string>
-    <string name="skills_no_match">אין מיומנויות מתאימות</string>
-    <string name="skills_no_match_sub">אפשר לנסות מילה או מסנן אחרים.</string>
-    <string name="skills_locked_plugin">תוסף</string>
-    <string name="skills_always_on">תמיד פועלת</string>
-    <string name="skills_cant_turn_off">אי אפשר לכבות את %1$s</string>
     <string name="skills_needs_setup">נדרשת הגדרה: %1$s</string>
 
     <string name="plugins_section">תוספים</string>
