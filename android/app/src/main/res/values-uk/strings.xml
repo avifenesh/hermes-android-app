@@ -518,8 +518,8 @@
         <item quantity="many">%1$d рішень чекають на вас, нових: %2$d</item>
         <item quantity="other">%1$d рішення чекає на вас, нових: %2$d</item>
     </plurals>
-    <string name="me_skills">Навички й плагіни</string>
-    <string name="me_skills_sub">Вмикайте й вимикайте навички, плагіни та MCP-сервери</string>
+    <string name="me_plugins">Плагіни й MCP</string>
+    <string name="me_plugins_sub">Вмикайте й вимикайте плагіни та MCP-сервери</string>
     <string name="me_memory">Пам\'ять</string>
     <string name="me_memory_sub">Що %1$s пам\'ятає про вас</string>
     <string name="me_usage">Використання</string>
@@ -826,26 +826,10 @@
     <string name="settings_load_failed">Не вдалося завантажити налаштування: %1$s</string>
     <string name="settings_nothing_matches">Нічого не знайдено</string>
     <string name="settings_try_another">Спробуйте інше слово чи категорію.</string>
-    <string name="ext_title">Навички й плагіни</string>
+    <string name="ext_title">Плагіни й MCP</string>
     <string name="ext_subtitle">Що може використовувати %1$s</string>
     <string name="ext_open_hub">Хаб</string>
-    <string name="ext_tab_skills">Навички</string>
     <string name="ext_tab_plugins">Плагіни</string>
-    <string name="skills_category_general">загальні</string>
-    <string name="skills_search_hint">Шукати навички</string>
-    <string name="skills_filter_all">Усі %1$d</string>
-    <string name="skills_filter_off">Вимкнені %1$d</string>
-    <string name="skills_filter_agent">Автор: %1$s</string>
-    <string name="skills_filter_hub">Хаб</string>
-    <string name="skills_filter_bundled">Вбудовані</string>
-    <string name="skills_toggle_note">Перемикачі діють для нових чатів. Поточні чати зберігають свій список навичок, щоб кеш промпта не скидався.</string>
-    <string name="skills_empty_title">Немає встановлених навичок</string>
-    <string name="skills_empty_sub">Перегляньте Хаб, щоб додати навички.</string>
-    <string name="skills_no_match">Немає відповідних навичок</string>
-    <string name="skills_no_match_sub">Спробуйте інше слово чи фільтр.</string>
-    <string name="skills_locked_plugin">плагін</string>
-    <string name="skills_always_on">завжди ввімкнено</string>
-    <string name="skills_cant_turn_off">Навичку %1$s не можна вимкнути</string>
     <string name="skills_needs_setup">Потрібне налаштування: %1$s</string>
     <string name="plugins_section">Плагіни</string>
     <plurals name="plugins_on_count">
@@ -1156,7 +1140,7 @@
     <string name="hub_no_matching_skills">Немає відповідних навичок</string>
     <string name="hub_no_matching_skills_discover">Спробуйте іншу категорію, джерело чи пошук. Установлені навички є в розділі «Установлені».</string>
     <string name="hub_no_matching_skills_body">Спробуйте іншу категорію чи слово для пошуку.</string>
-    <string name="hub_installed_locally">Установлено локально · керування в «Навички й плагіни»</string>
+    <string name="hub_installed_locally">Установлено локально</string>
     <string name="hub_scope_discover">Огляд</string>
     <string name="hub_scope_installed">Установлені</string>
     <string name="hub_status_installed">установлено</string>
@@ -1189,7 +1173,6 @@
         <item quantity="other">Показати %1$d знахідки</item>
     </plurals>
     <string name="hub_uninstall">Видалити</string>
-    <string name="hub_manage_in_extensions">Керувати в «Навички й плагіни»</string>
     <string name="hub_scan_policy_refuses">Політика перевірки %1$s відхиляє цю навичку. З телефона це не обійти; за потреби перегляньте її на комп\'ютері.</string>
     <string name="hub_files">Файли</string>
     <string name="hub_confirm_install">Установити %1$s?</string>

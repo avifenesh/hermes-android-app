@@ -701,7 +701,7 @@ fun MeScreen() {
                             else pluralStringResource(R.plurals.me_radar_decisions_desc, needs, needs)) { Ui.push(Route.RadarR) }
                 }
                 Line()
-                NavRow(Ic.blocks, stringResource(R.string.me_skills), stringResource(R.string.me_skills_sub)) { Ui.push(Route.ExtR) }
+                NavRow(Ic.blocks, stringResource(R.string.me_plugins), stringResource(R.string.me_plugins_sub)) { Ui.push(Route.ExtR) }
                 Line()
                 NavRow(Ic.book, stringResource(R.string.me_memory), stringResource(R.string.me_memory_sub, bidiIsolate(agentName()))) { Ui.push(Route.MemoryR) }
                 Line()

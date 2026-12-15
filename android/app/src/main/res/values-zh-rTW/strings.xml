@@ -465,8 +465,8 @@
     <plurals name="me_radar_decisions_new_desc">
         <item quantity="other">有 %1$d 項決定需要你處理，其中 %2$d 項是新的</item>
     </plurals>
-    <string name="me_skills">技能與外掛</string>
-    <string name="me_skills_sub">開啟或關閉技能、外掛和 MCP 伺服器</string>
+    <string name="me_plugins">外掛與 MCP</string>
+    <string name="me_plugins_sub">開啟或關閉外掛和 MCP 伺服器</string>
     <string name="me_memory">記憶</string>
     <string name="me_memory_sub">%1$s 記得的關於你的事</string>
     <string name="me_usage">用量</string>
@@ -733,26 +733,10 @@
     <string name="settings_load_failed">無法載入設定：%1$s</string>
     <string name="settings_nothing_matches">沒有符合的項目</string>
     <string name="settings_try_another">請試試其他字詞或類別。</string>
-    <string name="ext_title">技能與外掛</string>
+    <string name="ext_title">外掛與 MCP</string>
     <string name="ext_subtitle">%1$s 可以使用的項目</string>
     <string name="ext_open_hub">擴充中心</string>
-    <string name="ext_tab_skills">技能</string>
     <string name="ext_tab_plugins">外掛</string>
-    <string name="skills_category_general">一般</string>
-    <string name="skills_search_hint">搜尋技能</string>
-    <string name="skills_filter_all">全部 %1$d</string>
-    <string name="skills_filter_off">已關閉 %1$d</string>
-    <string name="skills_filter_agent">由 %1$s 建立</string>
-    <string name="skills_filter_hub">擴充中心</string>
-    <string name="skills_filter_bundled">內建</string>
-    <string name="skills_toggle_note">開關設定會套用到新對話。進行中的對話會保留原本的技能清單，讓提示快取持續有效。</string>
-    <string name="skills_empty_title">尚未安裝技能</string>
-    <string name="skills_empty_sub">瀏覽擴充中心來新增技能。</string>
-    <string name="skills_no_match">沒有符合的技能</string>
-    <string name="skills_no_match_sub">請試試其他字詞或篩選條件。</string>
-    <string name="skills_locked_plugin">外掛</string>
-    <string name="skills_always_on">一律開啟</string>
-    <string name="skills_cant_turn_off">無法關閉 %1$s</string>
     <string name="skills_needs_setup">需要設定：%1$s</string>
     <string name="plugins_section">外掛</string>
     <plurals name="plugins_on_count">
@@ -1011,7 +995,7 @@
     <string name="hub_no_matching_skills">沒有符合的技能</string>
     <string name="hub_no_matching_skills_discover">請試試其他類別、來源或搜尋字詞。已安裝的技能在「已安裝」中。</string>
     <string name="hub_no_matching_skills_body">請試試其他類別或搜尋字詞。</string>
-    <string name="hub_installed_locally">已在本機安裝 · 請在「技能與外掛」中管理</string>
+    <string name="hub_installed_locally">已在本機安裝</string>
     <string name="hub_scope_discover">探索</string>
     <string name="hub_scope_installed">已安裝</string>
     <string name="hub_status_installed">已安裝</string>
@@ -1041,7 +1025,6 @@
         <item quantity="other">顯示 %1$d 個發現項目</item>
     </plurals>
     <string name="hub_uninstall">解除安裝</string>
-    <string name="hub_manage_in_extensions">在「技能與外掛」中管理</string>
     <string name="hub_scan_policy_refuses">%1$s 的掃描政策拒絕這個技能。手機上無法覆寫；如果確實需要，請在主機上檢查。</string>
     <string name="hub_files">檔案</string>
     <string name="hub_confirm_install">要安裝 %1$s 嗎？</string>

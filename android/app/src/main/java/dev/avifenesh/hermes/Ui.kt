@@ -114,7 +114,7 @@ sealed interface Route {
     data object AllSettingsR : Route
     data object ExtR : Route
     data object MemoryR : Route
-    data class SkillR(val name: String) : Route
+    data class SkillR(val name: String, val profile: String = "") : Route
     data class CronEditR(val id: String?) : Route
     data object SearchR : Route
     data object UsageR : Route
@@ -287,7 +287,7 @@ fun Main() {
                     is Route.AllSettingsR -> AllSettingsScreen()
                     is Route.ExtR -> ExtScreen()
                     is Route.MemoryR -> MemoryScreen()
-                    is Route.SkillR -> SkillScreen(r.name)
+                    is Route.SkillR -> SkillScreen(r.name, r.profile)
                     is Route.CronEditR -> CronEditScreen(r.id)
                     is Route.SearchR -> SearchScreen()
                     is Route.UsageR -> UsageScreen()

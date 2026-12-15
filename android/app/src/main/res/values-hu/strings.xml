@@ -482,8 +482,8 @@
         <item quantity="one">%1$d döntés Önre vár, %2$d új</item>
         <item quantity="other">%1$d döntés Önre vár, %2$d új</item>
     </plurals>
-    <string name="me_skills">Készségek és bővítmények</string>
-    <string name="me_skills_sub">Készségek, bővítmények és MCP-kiszolgálók be- és kikapcsolása</string>
+    <string name="me_plugins">Bővítmények és MCP</string>
+    <string name="me_plugins_sub">Bővítmények és MCP-kiszolgálók be- és kikapcsolása</string>
     <string name="me_memory">Memória</string>
     <string name="me_memory_sub">Amit %1$s megjegyzett Önről</string>
     <string name="me_usage">Használat</string>
@@ -763,26 +763,10 @@
     <string name="settings_load_failed">Nem sikerült betölteni a beállításokat: %1$s</string>
     <string name="settings_nothing_matches">Nincs egyezés</string>
     <string name="settings_try_another">Próbáljon más szót vagy kategóriát.</string>
-    <string name="ext_title">Készségek és bővítmények</string>
+    <string name="ext_title">Bővítmények és MCP</string>
     <string name="ext_subtitle">Amit %1$s használhat</string>
     <string name="ext_open_hub">Hub</string>
-    <string name="ext_tab_skills">Készségek</string>
     <string name="ext_tab_plugins">Bővítmények</string>
-    <string name="skills_category_general">általános</string>
-    <string name="skills_search_hint">Készségek keresése</string>
-    <string name="skills_filter_all">Összes %1$d</string>
-    <string name="skills_filter_off">Kikapcsolt %1$d</string>
-    <string name="skills_filter_agent">%1$s készítette</string>
-    <string name="skills_filter_hub">Hub</string>
-    <string name="skills_filter_bundled">Mellékelt</string>
-    <string name="skills_toggle_note">A kapcsolók az új csevegésekre vonatkoznak. A futó csevegések megtartják a készséglistájukat, hogy a prompt-gyorsítótár megmaradjon.</string>
-    <string name="skills_empty_title">Nincs telepített készség</string>
-    <string name="skills_empty_sub">Készségek hozzáadásához böngésszen a Hubban.</string>
-    <string name="skills_no_match">Nincs egyező készség</string>
-    <string name="skills_no_match_sub">Próbáljon más szót vagy szűrőt.</string>
-    <string name="skills_locked_plugin">bővítmény</string>
-    <string name="skills_always_on">mindig be</string>
-    <string name="skills_cant_turn_off">%1$s nem kapcsolható ki</string>
     <string name="skills_needs_setup">Beállítás szükséges: %1$s</string>
     <string name="plugins_section">Bővítmények</string>
     <plurals name="plugins_on_count">
@@ -1058,7 +1042,7 @@
     <string name="hub_no_matching_skills">Nincs egyező készség</string>
     <string name="hub_no_matching_skills_discover">Próbáljon másik kategóriát, forrást vagy keresést. A telepített készségek a Telepítve nézetben vannak.</string>
     <string name="hub_no_matching_skills_body">Próbáljon másik kategóriát vagy keresőszót.</string>
-    <string name="hub_installed_locally">Helyileg telepítve · kezelés: Készségek és bővítmények</string>
+    <string name="hub_installed_locally">Helyileg telepítve</string>
     <string name="hub_scope_discover">Felfedezés</string>
     <string name="hub_scope_installed">Telepítve</string>
     <string name="hub_status_installed">telepítve</string>
@@ -1089,7 +1073,6 @@
         <item quantity="other">%1$d megállapítás megjelenítése</item>
     </plurals>
     <string name="hub_uninstall">Eltávolítás</string>
-    <string name="hub_manage_in_extensions">Kezelés: Készségek és bővítmények</string>
     <string name="hub_scan_policy_refuses">%1$s vizsgálati szabályzata elutasítja ezt a készséget. A telefonról nem lehet felülbírálni; ha muszáj, nézze át a gépen.</string>
     <string name="hub_files">Fájlok</string>
     <string name="hub_confirm_install">Telepíti ezt: %1$s?</string>

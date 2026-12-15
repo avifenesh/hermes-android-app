@@ -482,8 +482,8 @@
         <item quantity="one">%1$d besluit het jou nodig, %2$d nuut</item>
         <item quantity="other">%1$d besluite het jou nodig, %2$d nuut</item>
     </plurals>
-    <string name="me_skills">Vaardighede &amp; inproppe</string>
-    <string name="me_skills_sub">Skakel vaardighede, inproppe en MCP-bedieners aan of af</string>
+    <string name="me_plugins">Inproppe &amp; MCP</string>
+    <string name="me_plugins_sub">Skakel inproppe en MCP-bedieners aan of af</string>
     <string name="me_memory">Geheue</string>
     <string name="me_memory_sub">Wat %1$s van jou onthou</string>
     <string name="me_usage">Gebruik</string>
@@ -763,26 +763,10 @@
     <string name="settings_load_failed">Kon nie instellings laai nie: %1$s</string>
     <string name="settings_nothing_matches">Niks stem ooreen nie</string>
     <string name="settings_try_another">Probeer \'n ander woord of kategorie.</string>
-    <string name="ext_title">Vaardighede &amp; inproppe</string>
+    <string name="ext_title">Inproppe &amp; MCP</string>
     <string name="ext_subtitle">Wat %1$s kan gebruik</string>
     <string name="ext_open_hub">Hub</string>
-    <string name="ext_tab_skills">Vaardighede</string>
     <string name="ext_tab_plugins">Inproppe</string>
-    <string name="skills_category_general">algemeen</string>
-    <string name="skills_search_hint">Soek vaardighede</string>
-    <string name="skills_filter_all">Alles %1$d</string>
-    <string name="skills_filter_off">Af %1$d</string>
-    <string name="skills_filter_agent">Deur %1$s gemaak</string>
-    <string name="skills_filter_hub">Hub</string>
-    <string name="skills_filter_bundled">Ingesluit</string>
-    <string name="skills_toggle_note">Wisselings geld vir nuwe kletse. Lopende kletse hou hul vaardigheidslys sodat die opdragkas behoue bly.</string>
-    <string name="skills_empty_title">Geen vaardighede geïnstalleer nie</string>
-    <string name="skills_empty_sub">Blaai deur die Hub om vaardighede by te voeg.</string>
-    <string name="skills_no_match">Geen ooreenstemmende vaardighede nie</string>
-    <string name="skills_no_match_sub">Probeer \'n ander woord of filter.</string>
-    <string name="skills_locked_plugin">inprop</string>
-    <string name="skills_always_on">altyd aan</string>
-    <string name="skills_cant_turn_off">%1$s kan nie afgeskakel word nie</string>
     <string name="skills_needs_setup">Benodig opstelling: %1$s</string>
     <string name="plugins_section">Inproppe</string>
     <plurals name="plugins_on_count">
@@ -1058,7 +1042,7 @@
     <string name="hub_no_matching_skills">Geen ooreenstemmende vaardighede nie</string>
     <string name="hub_no_matching_skills_discover">Probeer \'n ander kategorie, bron of soektog. Geïnstalleerde vaardighede is in Geïnstalleer.</string>
     <string name="hub_no_matching_skills_body">Probeer \'n ander kategorie of soekwoord.</string>
-    <string name="hub_installed_locally">Plaaslik geïnstalleer · bestuur in Vaardighede &amp; inproppe</string>
+    <string name="hub_installed_locally">Plaaslik geïnstalleer</string>
     <string name="hub_scope_discover">Ontdek</string>
     <string name="hub_scope_installed">Geïnstalleer</string>
     <string name="hub_status_installed">geïnstalleer</string>
@@ -1089,7 +1073,6 @@
         <item quantity="other">Wys %1$d bevindings</item>
     </plurals>
     <string name="hub_uninstall">Deïnstalleer</string>
-    <string name="hub_manage_in_extensions">Bestuur in Vaardighede &amp; inproppe</string>
     <string name="hub_scan_policy_refuses">%1$s se skanderingsbeleid weier hierdie vaardigheid. Daar is geen oorskrywing vanaf die foon nie; hersien dit op die masjien as jy moet.</string>
     <string name="hub_files">Lêers</string>
     <string name="hub_confirm_install">Installeer %1$s?</string>

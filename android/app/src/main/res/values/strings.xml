@@ -831,8 +831,8 @@
         <item quantity="one">%1$d decision needs you, %2$d new</item>
         <item quantity="other">%1$d decisions need you, %2$d new</item>
     </plurals>
-    <string name="me_skills">Skills &amp; plugins</string>
-    <string name="me_skills_sub">Turn skills, plugins and MCP servers on or off</string>
+    <string name="me_plugins">Plugins &amp; MCP</string>
+    <string name="me_plugins_sub">Turn plugins and MCP servers on or off</string>
     <string name="me_memory">Memory</string>
     <!-- %1$s: the user's agent name. -->
     <string name="me_memory_sub">What %1$s remembers about you</string>
@@ -1302,41 +1302,16 @@
     <string name="settings_nothing_matches">Nothing matches</string>
     <string name="settings_try_another">Try another word or category.</string>
 
-    <!-- ===== Skills & plugins screen ===== -->
-    <string name="ext_title">Skills &amp; plugins</string>
+    <!-- ===== Plugins and MCP screen ===== -->
+    <string name="ext_title">Plugins &amp; MCP</string>
     <!-- %1$s: the agent's name -->
     <string name="ext_subtitle">What %1$s can use</string>
     <!-- Button that opens the Hub, the catalog to install skills and plugins from -->
     <string name="ext_open_hub">Hub</string>
     <!-- Tabs -->
-    <string name="ext_tab_skills">Skills</string>
     <string name="ext_tab_plugins">Plugins</string>
 
-    <!-- ===== Skills tab and skill page ===== -->
-    <!-- Heading for skills without a category. Lowercase like the category names from the machine. -->
-    <string name="skills_category_general">general</string>
-    <string name="skills_search_hint">Search skills</string>
-    <!-- Filter chip. %1$d: number of skills -->
-    <string name="skills_filter_all">All %1$d</string>
-    <!-- Filter chip: skills that are turned off. %1$d: how many -->
-    <string name="skills_filter_off">Off %1$d</string>
-    <!-- Filter chip. %1$s: the agent's name -->
-    <string name="skills_filter_agent">Made by %1$s</string>
-    <!-- Filter chip: skills installed from the Hub -->
-    <string name="skills_filter_hub">Hub</string>
-    <!-- Filter chip: skills that ship with the agent -->
-    <string name="skills_filter_bundled">Bundled</string>
-    <string name="skills_toggle_note">Toggles apply to new chats. Running chats keep their skill list so the prompt cache holds.</string>
-    <string name="skills_empty_title">No skills installed</string>
-    <string name="skills_empty_sub">Browse the Hub to add skills.</string>
-    <string name="skills_no_match">No matching skills</string>
-    <string name="skills_no_match_sub">Try another word or filter.</string>
-    <!-- Shown instead of a switch on a skill a plugin provides. Lowercase. -->
-    <string name="skills_locked_plugin">plugin</string>
-    <!-- Shown instead of a switch on a skill that cannot be turned off. Lowercase. -->
-    <string name="skills_always_on">always on</string>
-    <!-- Toast. %1$s: skill name -->
-    <string name="skills_cant_turn_off">%1$s can\'t be turned off</string>
+    <!-- ===== Skill page ===== -->
     <!-- %1$s: comma-separated environment variables or commands the skill still needs -->
     <string name="skills_needs_setup">Needs setup: %1$s</string>
 
@@ -1791,8 +1766,8 @@
     <string name="hub_no_matching_skills_discover">Try another category, source or search. Installed skills are in Installed.</string>
     <!-- Empty list text. -->
     <string name="hub_no_matching_skills_body">Try another category or search word.</string>
-    <!-- Row subtitle for a skill installed by hand on the machine. "Skills &amp; plugins" is the title of another screen (ext_title). -->
-    <string name="hub_installed_locally">Installed locally · manage in Skills &amp; plugins</string>
+    <!-- Row subtitle for a skill installed by hand on the machine. -->
+    <string name="hub_installed_locally">Installed locally</string>
     <!-- View chip: items not installed yet. -->
     <string name="hub_scope_discover">Discover</string>
     <!-- View chip: items already installed. -->
@@ -1850,8 +1825,6 @@
     </plurals>
     <!-- Button. -->
     <string name="hub_uninstall">Uninstall</string>
-    <!-- Button. "Skills &amp; plugins" is the title of another screen (ext_title). -->
-    <string name="hub_manage_in_extensions">Manage in Skills &amp; plugins</string>
     <!-- %1$s: "Hermes", the agent software (not translated). -->
     <string name="hub_scan_policy_refuses">%1$s\' scan policy refuses this skill. There is no override from the phone; review it on the machine if you must.</string>
     <!-- Section title: files in the skill. -->

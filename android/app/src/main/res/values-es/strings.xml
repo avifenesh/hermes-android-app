@@ -565,8 +565,8 @@
         <item quantity="many">%1$d decisiones te necesitan, %2$d nuevas</item>
         <item quantity="other">%1$d decisiones te necesitan, %2$d nuevas</item>
     </plurals>
-    <string name="me_skills">Skills y plugins</string>
-    <string name="me_skills_sub">Activa o desactiva skills, plugins y servidores MCP</string>
+    <string name="me_plugins">Plugins y MCP</string>
+    <string name="me_plugins_sub">Activa o desactiva plugins y servidores MCP</string>
     <string name="me_memory">Memoria</string>
     <string name="me_memory_sub">Lo que %1$s recuerda de ti</string>
     <string name="me_usage">Uso</string>
@@ -888,29 +888,13 @@
     <string name="settings_nothing_matches">No hay coincidencias</string>
     <string name="settings_try_another">Prueba con otra palabra o categoría.</string>
 
-    <!-- ===== Skills & plugins screen ===== -->
-    <string name="ext_title">Skills y plugins</string>
+    <!-- ===== Plugins and MCP screen ===== -->
+    <string name="ext_title">Plugins y MCP</string>
     <string name="ext_subtitle">Lo que %1$s puede usar</string>
     <string name="ext_open_hub">Hub</string>
-    <string name="ext_tab_skills">Skills</string>
     <string name="ext_tab_plugins">Plugins</string>
 
-    <!-- ===== Skills tab and skill page ===== -->
-    <string name="skills_category_general">general</string>
-    <string name="skills_search_hint">Buscar skills</string>
-    <string name="skills_filter_all">Todas %1$d</string>
-    <string name="skills_filter_off">Desactivadas %1$d</string>
-    <string name="skills_filter_agent">Creadas por %1$s</string>
-    <string name="skills_filter_hub">Hub</string>
-    <string name="skills_filter_bundled">Incluidas</string>
-    <string name="skills_toggle_note">Los cambios se aplican a los chats nuevos. Los chats en curso mantienen su lista de skills para conservar la caché del prompt.</string>
-    <string name="skills_empty_title">No hay skills instaladas</string>
-    <string name="skills_empty_sub">Explora el Hub para añadir skills.</string>
-    <string name="skills_no_match">No hay skills que coincidan</string>
-    <string name="skills_no_match_sub">Prueba con otra palabra u otro filtro.</string>
-    <string name="skills_locked_plugin">plugin</string>
-    <string name="skills_always_on">siempre activa</string>
-    <string name="skills_cant_turn_off">%1$s no se puede desactivar</string>
+    <!-- ===== Skill page ===== -->
     <string name="skills_needs_setup">Requiere configuración: %1$s</string>
 
     <!-- ===== Plugins tab ===== -->
@@ -1233,7 +1217,7 @@
     <string name="hub_no_matching_skills">No hay skills que coincidan</string>
     <string name="hub_no_matching_skills_discover">Prueba con otra categoría, fuente o búsqueda. Las skills instaladas están en «Instaladas».</string>
     <string name="hub_no_matching_skills_body">Prueba con otra categoría o palabra.</string>
-    <string name="hub_installed_locally">Instalada en local · gestiónala en «Extensiones»</string>
+    <string name="hub_installed_locally">Instalada en local</string>
     <string name="hub_scope_discover">Descubrir</string>
     <string name="hub_scope_installed">Instaladas</string>
     <string name="hub_status_installed">instalada</string>
@@ -1265,7 +1249,6 @@
         <item quantity="other">Mostrar %1$d hallazgos</item>
     </plurals>
     <string name="hub_uninstall">Desinstalar</string>
-    <string name="hub_manage_in_extensions">Gestionar en «Extensiones»</string>
     <string name="hub_scan_policy_refuses">La política de análisis de %1$s rechaza esta skill. No se puede anular desde el teléfono; revísala en la máquina si es necesario.</string>
     <string name="hub_files">Archivos</string>
     <string name="hub_confirm_install">¿Instalar %1$s?</string>

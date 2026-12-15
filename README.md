@@ -46,7 +46,7 @@ provider, Google SDK and voluntary support/reporting data flows are described in
   explicitly granted Accessibility service, with a persistent Stop notification and device
   authentication. Off by default.
 
-[Privacy](docs/privacy-policy.md) · [Security](SECURITY.md) · [What was verified](docs/release-0.16.19.md) · [QA scope](docs/android-qa.md) · [Distributions](docs/distribution-flavors.md)
+[Privacy](docs/privacy-policy.md) · [Security](SECURITY.md) · [What was verified](docs/release-0.16.20.md) · [QA scope](docs/android-qa.md) · [Distributions](docs/distribution-flavors.md)
 
 ## Herms on Google Play
 
@@ -68,9 +68,9 @@ Before installation, verify the downloaded APK using `sha256sum` and Android SDK
 
 ```sh
 # Set APK to the file you downloaded. Compare this digest with its release checksum.
-APK=Hermes-0.16.19.apk
+APK=Hermes-0.16.20.apk
 printf '%s  %s\n' \
-  0a81b87c7f4b2440feaeef1325f249ab0599245e29c572618fd85cf841ed9df8 "$APK" | sha256sum --check -
+  13590051f3841c9e09a47eb1fcf1520f0e47f39d244207e76b83be98c67b578b "$APK" | sha256sum --check -
 apksigner verify --verbose --print-certs "$APK"
 ```
 

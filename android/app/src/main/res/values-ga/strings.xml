@@ -533,8 +533,8 @@
         <item quantity="many">%1$d gcinneadh ag fanacht ort, %2$d nua</item>
         <item quantity="other">%1$d cinneadh ag fanacht ort, %2$d nua</item>
     </plurals>
-    <string name="me_skills">Scileanna agus plugins</string>
-    <string name="me_skills_sub">Cas scileanna, plugins agus freastalaithe MCP air nó as</string>
+    <string name="me_plugins">Plugins agus MCP</string>
+    <string name="me_plugins_sub">Cas plugins agus freastalaithe MCP air nó as</string>
     <string name="me_memory">Cuimhne</string>
     <string name="me_memory_sub">Cad is cuimhin le %1$s fút</string>
     <string name="me_usage">Úsáid</string>
@@ -853,26 +853,10 @@
     <string name="settings_load_failed">Níorbh fhéidir na socruithe a luchtú: %1$s</string>
     <string name="settings_nothing_matches">Níl aon rud ag teacht leis</string>
     <string name="settings_try_another">Bain triail as focal nó catagóir eile.</string>
-    <string name="ext_title">Scileanna agus plugins</string>
+    <string name="ext_title">Plugins agus MCP</string>
     <string name="ext_subtitle">Cad is féidir le %1$s a úsáid</string>
     <string name="ext_open_hub">Mol</string>
-    <string name="ext_tab_skills">Scileanna</string>
     <string name="ext_tab_plugins">Plugins</string>
-    <string name="skills_category_general">ginearálta</string>
-    <string name="skills_search_hint">Cuardaigh scileanna</string>
-    <string name="skills_filter_all">Uile %1$d</string>
-    <string name="skills_filter_off">As %1$d</string>
-    <string name="skills_filter_agent">Déanta ag %1$s</string>
-    <string name="skills_filter_hub">Mol</string>
-    <string name="skills_filter_bundled">Cuachta</string>
-    <string name="skills_toggle_note">Bíonn éifeacht ag scoráin ar chomhráite nua. Coinníonn comhráite reatha a liosta scileanna ionas go bhfanann cache an prompt.</string>
-    <string name="skills_empty_title">Níl aon scil suiteáilte</string>
-    <string name="skills_empty_sub">Brabhsáil an Mol chun scileanna a chur leis.</string>
-    <string name="skills_no_match">Níl scil ar bith ag teacht leis</string>
-    <string name="skills_no_match_sub">Bain triail as focal nó scagaire eile.</string>
-    <string name="skills_locked_plugin">plugin</string>
-    <string name="skills_always_on">ar siúl i gcónaí</string>
-    <string name="skills_cant_turn_off">Ní féidir %1$s a chasadh as</string>
     <string name="skills_needs_setup">Socrú ag teastáil: %1$s</string>
     <string name="plugins_section">Plugins</string>
     <plurals name="plugins_on_count">
@@ -1199,7 +1183,7 @@
     <string name="hub_no_matching_skills">Níl scil ar bith ag teacht leis</string>
     <string name="hub_no_matching_skills_discover">Bain triail as catagóir, foinse nó cuardach eile. Tá scileanna suiteáilte in “Suiteáilte”.</string>
     <string name="hub_no_matching_skills_body">Bain triail as catagóir nó focal cuardaigh eile.</string>
-    <string name="hub_installed_locally">Suiteáilte go háitiúil · bainistigh i “Scileanna agus plugins”</string>
+    <string name="hub_installed_locally">Suiteáilte go háitiúil</string>
     <string name="hub_scope_discover">Aimsigh</string>
     <string name="hub_scope_installed">Suiteáilte</string>
     <string name="hub_status_installed">suiteáilte</string>
@@ -1233,7 +1217,6 @@
         <item quantity="other">Taispeáin %1$d toradh</item>
     </plurals>
     <string name="hub_uninstall">Díshuiteáil</string>
-    <string name="hub_manage_in_extensions">Bainistigh i “Scileanna agus plugins”</string>
     <string name="hub_scan_policy_refuses">Diúltaíonn polasaí scanta %1$s don scil seo. Níl aon sárú ar fáil ón bhfón; athbhreithnigh í ar an meaisín más gá.</string>
     <string name="hub_files">Comhaid</string>
     <string name="hub_confirm_install">Suiteáil %1$s?</string>

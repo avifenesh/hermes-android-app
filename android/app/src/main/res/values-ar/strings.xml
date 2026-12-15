@@ -552,8 +552,8 @@
         <item quantity="many">%1$d قرارًا بانتظارك، الجديد منها: %2$d</item>
         <item quantity="other">%1$d قرار بانتظارك، الجديد منها: %2$d</item>
     </plurals>
-    <string name="me_skills">المهارات والإضافات</string>
-    <string name="me_skills_sub">تفعيل المهارات والإضافات وخوادم MCP أو إيقافها</string>
+    <string name="me_plugins">الإضافات وMCP</string>
+    <string name="me_plugins_sub">تفعيل الإضافات وخوادم MCP أو إيقافها</string>
     <string name="me_memory">الذاكرة</string>
     <string name="me_memory_sub">ما في ذاكرة %1$s عنك</string>
     <string name="me_usage">الاستخدام</string>
@@ -886,26 +886,10 @@
     <string name="settings_load_failed">تعذّر تحميل الإعدادات: %1$s</string>
     <string name="settings_nothing_matches">لا توجد نتائج مطابقة</string>
     <string name="settings_try_another">جرّب كلمة أو فئة أخرى.</string>
-    <string name="ext_title">المهارات والإضافات</string>
+    <string name="ext_title">الإضافات وMCP</string>
     <string name="ext_subtitle">ما يمكن لـ %1$s استخدامه</string>
     <string name="ext_open_hub">المركز</string>
-    <string name="ext_tab_skills">المهارات</string>
     <string name="ext_tab_plugins">الإضافات</string>
-    <string name="skills_category_general">عام</string>
-    <string name="skills_search_hint">البحث في المهارات</string>
-    <string name="skills_filter_all">الكل %1$d</string>
-    <string name="skills_filter_off">معطّلة %1$d</string>
-    <string name="skills_filter_agent">من إنشاء %1$s</string>
-    <string name="skills_filter_hub">المركز</string>
-    <string name="skills_filter_bundled">مضمّنة</string>
-    <string name="skills_toggle_note">تسري التبديلات على المحادثات الجديدة. تحتفظ المحادثات الجارية بقائمة مهاراتها كي يبقى التخزين المؤقت للموجّه صالحًا.</string>
-    <string name="skills_empty_title">لا توجد مهارات مثبّتة</string>
-    <string name="skills_empty_sub">تصفّح المركز لإضافة مهارات.</string>
-    <string name="skills_no_match">لا توجد مهارات مطابقة</string>
-    <string name="skills_no_match_sub">جرّب كلمة أخرى أو عامل تصفية آخر.</string>
-    <string name="skills_locked_plugin">إضافة</string>
-    <string name="skills_always_on">مفعّلة دائمًا</string>
-    <string name="skills_cant_turn_off">لا يمكن إيقاف %1$s</string>
     <string name="skills_needs_setup">يتطلب إعدادًا: %1$s</string>
     <string name="plugins_section">الإضافات</string>
     <plurals name="plugins_on_count">
@@ -1250,7 +1234,7 @@
     <string name="hub_no_matching_skills">لا توجد مهارات مطابقة</string>
     <string name="hub_no_matching_skills_discover">جرّب فئة أو مصدرًا أو بحثًا آخر. المهارات المثبّتة موجودة في «المثبّتة».</string>
     <string name="hub_no_matching_skills_body">جرّب فئة أو كلمة بحث أخرى.</string>
-    <string name="hub_installed_locally">مثبّتة محليًا · إدارتها من «المهارات والإضافات»</string>
+    <string name="hub_installed_locally">مثبّتة محليًا</string>
     <string name="hub_scope_discover">استكشاف</string>
     <string name="hub_scope_installed">المثبّتة</string>
     <string name="hub_status_installed">مثبّتة</string>
@@ -1285,7 +1269,6 @@
         <item quantity="other">إظهار %1$d نتيجة</item>
     </plurals>
     <string name="hub_uninstall">إلغاء التثبيت</string>
-    <string name="hub_manage_in_extensions">الإدارة من «المهارات والإضافات»</string>
     <string name="hub_scan_policy_refuses">ترفض سياسة الفحص في %1$s هذه المهارة. لا يمكن تجاوز ذلك من الهاتف، فراجِعها على الجهاز إذا لزم الأمر.</string>
     <string name="hub_files">الملفات</string>
     <string name="hub_confirm_install">هل تريد تثبيت %1$s؟</string>
