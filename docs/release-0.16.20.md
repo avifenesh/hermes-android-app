@@ -7,8 +7,8 @@ One interface cleanup on top of 0.16.19, for both the full app and Herms on Goog
 - **Plugins and MCP.** Me > Skills & plugins is now Me > Plugins & MCP. The unused
   Skills tab is removed, Plugins opens first, and only Plugins and MCP remain.
 - Skills remain available in the Hub and in scheduled-job settings. Installed Hub skills
-  open their existing detail page directly; the skill detail route and server endpoints
-  are unchanged.
+  open their existing detail page directly with the selected profile. Requests without a
+  profile keep their existing detail route and server behavior.
 
 ## Server plugin
 
