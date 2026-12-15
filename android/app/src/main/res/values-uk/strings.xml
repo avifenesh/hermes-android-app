@@ -1140,7 +1140,7 @@
     <string name="hub_no_matching_skills">Немає відповідних навичок</string>
     <string name="hub_no_matching_skills_discover">Спробуйте іншу категорію, джерело чи пошук. Установлені навички є в розділі «Установлені».</string>
     <string name="hub_no_matching_skills_body">Спробуйте іншу категорію чи слово для пошуку.</string>
-    <string name="hub_installed_locally">Установлено локально · керування в «Навички й плагіни»</string>
+    <string name="hub_installed_locally">Установлено локально</string>
     <string name="hub_scope_discover">Огляд</string>
     <string name="hub_scope_installed">Установлені</string>
     <string name="hub_status_installed">установлено</string>
@@ -1173,7 +1173,6 @@
         <item quantity="other">Показати %1$d знахідки</item>
     </plurals>
     <string name="hub_uninstall">Видалити</string>
-    <string name="hub_manage_in_extensions">Керувати в «Навички й плагіни»</string>
     <string name="hub_scan_policy_refuses">Політика перевірки %1$s відхиляє цю навичку. З телефона це не обійти; за потреби перегляньте її на комп\'ютері.</string>
     <string name="hub_files">Файли</string>
     <string name="hub_confirm_install">Установити %1$s?</string>

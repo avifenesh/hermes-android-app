@@ -1234,7 +1234,7 @@
     <string name="hub_no_matching_skills">لا توجد مهارات مطابقة</string>
     <string name="hub_no_matching_skills_discover">جرّب فئة أو مصدرًا أو بحثًا آخر. المهارات المثبّتة موجودة في «المثبّتة».</string>
     <string name="hub_no_matching_skills_body">جرّب فئة أو كلمة بحث أخرى.</string>
-    <string name="hub_installed_locally">مثبّتة محليًا · إدارتها من «المهارات والإضافات»</string>
+    <string name="hub_installed_locally">مثبّتة محليًا</string>
     <string name="hub_scope_discover">استكشاف</string>
     <string name="hub_scope_installed">المثبّتة</string>
     <string name="hub_status_installed">مثبّتة</string>
@@ -1269,7 +1269,6 @@
         <item quantity="other">إظهار %1$d نتيجة</item>
     </plurals>
     <string name="hub_uninstall">إلغاء التثبيت</string>
-    <string name="hub_manage_in_extensions">الإدارة من «المهارات والإضافات»</string>
     <string name="hub_scan_policy_refuses">ترفض سياسة الفحص في %1$s هذه المهارة. لا يمكن تجاوز ذلك من الهاتف، فراجِعها على الجهاز إذا لزم الأمر.</string>
     <string name="hub_files">الملفات</string>
     <string name="hub_confirm_install">هل تريد تثبيت %1$s؟</string>

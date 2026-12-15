@@ -1170,7 +1170,7 @@
     <string name="hub_no_matching_skills">Keine passenden Skills</string>
     <string name="hub_no_matching_skills_discover">Versuche eine andere Kategorie, Quelle oder Suche. Installierte Skills findest du unter „Installiert“.</string>
     <string name="hub_no_matching_skills_body">Versuche eine andere Kategorie oder ein anderes Suchwort.</string>
-    <string name="hub_installed_locally">Lokal installiert · in „Erweiterungen“ verwalten</string>
+    <string name="hub_installed_locally">Lokal installiert</string>
     <string name="hub_scope_discover">Entdecken</string>
     <string name="hub_scope_installed">Installiert</string>
     <string name="hub_status_installed">installiert</string>
@@ -1201,7 +1201,6 @@
         <item quantity="other">%1$d Funde anzeigen</item>
     </plurals>
     <string name="hub_uninstall">Deinstallieren</string>
-    <string name="hub_manage_in_extensions">In „Erweiterungen“ verwalten</string>
     <string name="hub_scan_policy_refuses">Die Scan-Richtlinie von %1$s lehnt diesen Skill ab. Vom Smartphone aus gibt es keine Ausnahme; prüfe ihn bei Bedarf auf dem Rechner.</string>
     <string name="hub_files">Dateien</string>
     <string name="hub_confirm_install">%1$s installieren?</string>

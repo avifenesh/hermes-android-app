@@ -1217,7 +1217,7 @@
     <string name="hub_no_matching_skills">Nessuna skill corrispondente</string>
     <string name="hub_no_matching_skills_discover">Prova un\'altra categoria, fonte o ricerca. Le skill installate sono in «Installate».</string>
     <string name="hub_no_matching_skills_body">Prova un\'altra categoria o parola di ricerca.</string>
-    <string name="hub_installed_locally">Installata in locale · gestiscila in «Estensioni»</string>
+    <string name="hub_installed_locally">Installata in locale</string>
     <string name="hub_scope_discover">Scopri</string>
     <string name="hub_scope_installed">Installate</string>
     <string name="hub_status_installed">installata</string>
@@ -1249,7 +1249,6 @@
         <item quantity="other">Mostra %1$d risultati</item>
     </plurals>
     <string name="hub_uninstall">Disinstalla</string>
-    <string name="hub_manage_in_extensions">Gestisci in «Estensioni»</string>
     <string name="hub_scan_policy_refuses">Il criterio di scansione di %1$s rifiuta questa skill. Dal telefono non è possibile forzarla; se necessario, esaminala sulla macchina.</string>
     <string name="hub_files">File</string>
     <string name="hub_confirm_install">Installare %1$s?</string>

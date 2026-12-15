@@ -1151,7 +1151,7 @@
     <string name="hub_no_matching_skills">אין מיומנויות מתאימות</string>
     <string name="hub_no_matching_skills_discover">אפשר לנסות קטגוריה, מקור או חיפוש אחרים. מיומנויות מותקנות נמצאות ב\"מותקנים\".</string>
     <string name="hub_no_matching_skills_body">אפשר לנסות קטגוריה או מילת חיפוש אחרת.</string>
-    <string name="hub_installed_locally">הותקנה מקומית · ניהול במסך מיומנויות ותוספים</string>
+    <string name="hub_installed_locally">הותקנה מקומית</string>
     <string name="hub_scope_discover">גילוי</string>
     <string name="hub_scope_installed">מותקנים</string>
     <string name="hub_status_installed">מותקן</string>
@@ -1183,7 +1183,6 @@
         <item quantity="other">הצגת %1$d ממצאים</item>
     </plurals>
     <string name="hub_uninstall">הסרת התקנה</string>
-    <string name="hub_manage_in_extensions">ניהול במסך מיומנויות ותוספים</string>
     <string name="hub_scan_policy_refuses">מדיניות הסריקה של %1$s דוחה את המיומנות הזו. אי אפשר לעקוף את זה מהטלפון; אם חייבים, אפשר לבדוק אותה במכונה.</string>
     <string name="hub_files">קבצים</string>
     <string name="hub_confirm_install">להתקין את %1$s?</string>

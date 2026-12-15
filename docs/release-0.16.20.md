@@ -6,8 +6,9 @@ One interface cleanup on top of 0.16.19, for both the full app and Herms on Goog
 
 - **Plugins and MCP.** Me > Skills & plugins is now Me > Plugins & MCP. The unused
   Skills tab is removed, Plugins opens first, and only Plugins and MCP remain.
-- Skills remain available in the Hub and in scheduled-job settings. The skill detail
-  route and server endpoints are unchanged.
+- Skills remain available in the Hub and in scheduled-job settings. Installed Hub skills
+  open their existing detail page directly; the skill detail route and server endpoints
+  are unchanged.
 
 ## Server plugin
 
@@ -28,8 +29,8 @@ sideload app on this page stays "Hermes" and can be installed next to it.
 | Package | `dev.avifenesh.hermes` |
 | Version | `0.16.20` / versionCode `52` |
 | APK | `Hermes-0.16.20.apk` |
-| Bytes | `14887859` |
-| APK SHA-256 | `1ae9c730a9a641eaeef7331a9e54db7e7348c6adab7d58bac8cee141e29c0a92` |
+| Bytes | `14886411` |
+| APK SHA-256 | `6d5e495d8d31a94fec3c249c2614e23fdf47a1b6b6a892f4b469d5e0c08db00c` |
 | Signer SHA-256 | `cdd83d31e6ea91a853a973ed8647cb3a6f5408d1301b2e1e6d06a04bd33a27ee` |
 
 ## Executed focused verification
@@ -41,7 +42,8 @@ sideload app on this page stays "Hermes" and can be installed next to it.
   Plugins is selected, and no Skills tab remains.
 - The exact delivered APK passed the distribution boundary guard, signer and
   package/version checks. It was freshly installed on the emulator, paired over HTTPS
-  to the isolated synthetic review backend, and completed a chat send and scripted reply.
+  to the isolated synthetic review backend, opened a locally installed Hub skill directly,
+  and completed a chat send and scripted reply.
 - The plain-HTTP loopback pairing attempt was rejected by the release network security
   policy as expected; the successful release check used HTTPS without changing the app.
 

@@ -1042,7 +1042,7 @@
     <string name="hub_no_matching_skills">Nincs egyező készség</string>
     <string name="hub_no_matching_skills_discover">Próbáljon másik kategóriát, forrást vagy keresést. A telepített készségek a Telepítve nézetben vannak.</string>
     <string name="hub_no_matching_skills_body">Próbáljon másik kategóriát vagy keresőszót.</string>
-    <string name="hub_installed_locally">Helyileg telepítve · kezelés: Készségek és bővítmények</string>
+    <string name="hub_installed_locally">Helyileg telepítve</string>
     <string name="hub_scope_discover">Felfedezés</string>
     <string name="hub_scope_installed">Telepítve</string>
     <string name="hub_status_installed">telepítve</string>
@@ -1073,7 +1073,6 @@
         <item quantity="other">%1$d megállapítás megjelenítése</item>
     </plurals>
     <string name="hub_uninstall">Eltávolítás</string>
-    <string name="hub_manage_in_extensions">Kezelés: Készségek és bővítmények</string>
     <string name="hub_scan_policy_refuses">%1$s vizsgálati szabályzata elutasítja ezt a készséget. A telefonról nem lehet felülbírálni; ha muszáj, nézze át a gépen.</string>
     <string name="hub_files">Fájlok</string>
     <string name="hub_confirm_install">Telepíti ezt: %1$s?</string>

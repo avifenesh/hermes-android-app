@@ -1046,7 +1046,7 @@
     <string name="hub_no_matching_skills">Eşleşen yetenek yok</string>
     <string name="hub_no_matching_skills_discover">Başka bir kategori, kaynak veya arama deneyin. Yüklü yetenekler Yüklü bölümündedir.</string>
     <string name="hub_no_matching_skills_body">Başka bir kategori veya arama kelimesi deneyin.</string>
-    <string name="hub_installed_locally">Yerel olarak yüklü · Yetenekler ve eklentiler bölümünden yönetin</string>
+    <string name="hub_installed_locally">Yerel olarak yüklü</string>
     <string name="hub_scope_discover">Keşfet</string>
     <string name="hub_scope_installed">Yüklü</string>
     <string name="hub_status_installed">yüklü</string>
@@ -1077,7 +1077,6 @@
         <item quantity="other">%1$d bulguyu göster</item>
     </plurals>
     <string name="hub_uninstall">Kaldır</string>
-    <string name="hub_manage_in_extensions">Yetenekler ve eklentiler bölümünde yönet</string>
     <string name="hub_scan_policy_refuses">%1$s tarama politikası bu yeteneği reddediyor. Telefondan geçersiz kılınamaz; gerekirse makinede inceleyin.</string>
     <string name="hub_files">Dosyalar</string>
     <string name="hub_confirm_install">%1$s yüklensin mi?</string>

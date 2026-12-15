@@ -995,7 +995,7 @@
     <string name="hub_no_matching_skills">没有匹配的技能</string>
     <string name="hub_no_matching_skills_discover">换个类别、来源或搜索词试试。已安装的技能在“已安装”中。</string>
     <string name="hub_no_matching_skills_body">换个类别或搜索词试试。</string>
-    <string name="hub_installed_locally">已在本地安装 · 在“技能和插件”中管理</string>
+    <string name="hub_installed_locally">已在本地安装</string>
     <string name="hub_scope_discover">发现</string>
     <string name="hub_scope_installed">已安装</string>
     <string name="hub_status_installed">已安装</string>
@@ -1025,7 +1025,6 @@
         <item quantity="other">显示 %1$d 项发现</item>
     </plurals>
     <string name="hub_uninstall">卸载</string>
-    <string name="hub_manage_in_extensions">在“技能和插件”中管理</string>
     <string name="hub_scan_policy_refuses">%1$s 的扫描策略拒绝此技能。无法从手机上强制安装；如有必要，请在机器上审查。</string>
     <string name="hub_files">文件</string>
     <string name="hub_confirm_install">安装 %1$s？</string>

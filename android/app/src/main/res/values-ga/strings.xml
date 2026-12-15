@@ -1183,7 +1183,7 @@
     <string name="hub_no_matching_skills">Níl scil ar bith ag teacht leis</string>
     <string name="hub_no_matching_skills_discover">Bain triail as catagóir, foinse nó cuardach eile. Tá scileanna suiteáilte in “Suiteáilte”.</string>
     <string name="hub_no_matching_skills_body">Bain triail as catagóir nó focal cuardaigh eile.</string>
-    <string name="hub_installed_locally">Suiteáilte go háitiúil · bainistigh i “Scileanna agus plugins”</string>
+    <string name="hub_installed_locally">Suiteáilte go háitiúil</string>
     <string name="hub_scope_discover">Aimsigh</string>
     <string name="hub_scope_installed">Suiteáilte</string>
     <string name="hub_status_installed">suiteáilte</string>
@@ -1217,7 +1217,6 @@
         <item quantity="other">Taispeáin %1$d toradh</item>
     </plurals>
     <string name="hub_uninstall">Díshuiteáil</string>
-    <string name="hub_manage_in_extensions">Bainistigh i “Scileanna agus plugins”</string>
     <string name="hub_scan_policy_refuses">Diúltaíonn polasaí scanta %1$s don scil seo. Níl aon sárú ar fáil ón bhfón; athbhreithnigh í ar an meaisín más gá.</string>
     <string name="hub_files">Comhaid</string>
     <string name="hub_confirm_install">Suiteáil %1$s?</string>

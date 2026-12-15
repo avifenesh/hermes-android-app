@@ -1136,7 +1136,7 @@
     <string name="hub_no_matching_skills">Нет подходящих навыков</string>
     <string name="hub_no_matching_skills_discover">Попробуйте другую категорию, источник или запрос. Установленные навыки находятся в разделе «Установленные».</string>
     <string name="hub_no_matching_skills_body">Попробуйте другую категорию или слово для поиска.</string>
-    <string name="hub_installed_locally">Установлено локально · управление в разделе «Навыки и плагины»</string>
+    <string name="hub_installed_locally">Установлено локально</string>
     <string name="hub_scope_discover">Обзор</string>
     <string name="hub_scope_installed">Установленные</string>
     <string name="hub_status_installed">установлен</string>
@@ -1169,7 +1169,6 @@
         <item quantity="other">Показать %1$d замечания</item>
     </plurals>
     <string name="hub_uninstall">Удалить</string>
-    <string name="hub_manage_in_extensions">Управлять в разделе «Навыки и плагины»</string>
     <string name="hub_scan_policy_refuses">Политика проверки %1$s запрещает этот навык. С телефона это не обойти; при необходимости проверьте навык на компьютере.</string>
     <string name="hub_files">Файлы</string>
     <string name="hub_confirm_install">Установить %1$s?</string>

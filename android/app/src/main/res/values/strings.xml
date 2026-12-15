@@ -1766,8 +1766,8 @@
     <string name="hub_no_matching_skills_discover">Try another category, source or search. Installed skills are in Installed.</string>
     <!-- Empty list text. -->
     <string name="hub_no_matching_skills_body">Try another category or search word.</string>
-    <!-- Row subtitle for a skill installed by hand on the machine. "Skills &amp; plugins" is the title of another screen (ext_title). -->
-    <string name="hub_installed_locally">Installed locally · manage in Skills &amp; plugins</string>
+    <!-- Row subtitle for a skill installed by hand on the machine. -->
+    <string name="hub_installed_locally">Installed locally</string>
     <!-- View chip: items not installed yet. -->
     <string name="hub_scope_discover">Discover</string>
     <!-- View chip: items already installed. -->
@@ -1825,8 +1825,6 @@
     </plurals>
     <!-- Button. -->
     <string name="hub_uninstall">Uninstall</string>
-    <!-- Button. "Skills &amp; plugins" is the title of another screen (ext_title). -->
-    <string name="hub_manage_in_extensions">Manage in Skills &amp; plugins</string>
     <!-- %1$s: "Hermes", the agent software (not translated). -->
     <string name="hub_scan_policy_refuses">%1$s\' scan policy refuses this skill. There is no override from the phone; review it on the machine if you must.</string>
     <!-- Section title: files in the skill. -->

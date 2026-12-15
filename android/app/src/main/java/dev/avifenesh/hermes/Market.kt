@@ -264,7 +264,7 @@ fun HubSkillsTab(prof: String) {
         items(list, key = { "skill:" + it.str("identifier").ifBlank { it.str("inventory_id").ifBlank { it.str("name") } } }) { s ->
             if (s.optBoolean("installed") && !s.optBoolean("managed") && s.str("identifier").isBlank()) {
                 NavRow(Ic.blocks, s.str("name"), s.str("description").ifBlank { stringResource(R.string.hub_installed_locally) },
-                    contentTitle = true, contentSub = s.str("description").isNotBlank()) { Ui.push(Route.ExtR) }
+                    contentTitle = true, contentSub = s.str("description").isNotBlank()) { Ui.push(Route.SkillR(s.str("name"))) }
             } else SkillRow(s)
         }
         item { Spacer(Modifier.height(30.dp)) }
@@ -473,7 +473,7 @@ fun HubSkillScreen(ident: String) {
                             Btn(stringResource(R.string.common_update), Modifier.weight(1f), primary = false, enabled = !running) { ask = "update" }
                             Btn(stringResource(R.string.hub_uninstall), Modifier.weight(1f), danger = true, enabled = !running) { ask = "uninstall" }
                         } else {
-                            Btn(stringResource(R.string.hub_manage_in_extensions), Modifier.weight(1f), primary = false) { Ui.push(Route.ExtR) }
+                            Btn(stringResource(R.string.common_open), Modifier.weight(1f), primary = false) { Ui.push(Route.SkillR(o.str("installed_name"))) }
                         }
                     }
                     if (inst == null && !installedLocal && gate == HubLogic.Gate.REFUSED) Text(stringResource(R.string.hub_scan_policy_refuses, bidiIsolate(HERMES)),

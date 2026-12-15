@@ -995,7 +995,7 @@
     <string name="hub_no_matching_skills">沒有符合的技能</string>
     <string name="hub_no_matching_skills_discover">請試試其他類別、來源或搜尋字詞。已安裝的技能在「已安裝」中。</string>
     <string name="hub_no_matching_skills_body">請試試其他類別或搜尋字詞。</string>
-    <string name="hub_installed_locally">已在本機安裝 · 請在「技能與外掛」中管理</string>
+    <string name="hub_installed_locally">已在本機安裝</string>
     <string name="hub_scope_discover">探索</string>
     <string name="hub_scope_installed">已安裝</string>
     <string name="hub_status_installed">已安裝</string>
@@ -1025,7 +1025,6 @@
         <item quantity="other">顯示 %1$d 個發現項目</item>
     </plurals>
     <string name="hub_uninstall">解除安裝</string>
-    <string name="hub_manage_in_extensions">在「技能與外掛」中管理</string>
     <string name="hub_scan_policy_refuses">%1$s 的掃描政策拒絕這個技能。手機上無法覆寫；如果確實需要，請在主機上檢查。</string>
     <string name="hub_files">檔案</string>
     <string name="hub_confirm_install">要安裝 %1$s 嗎？</string>

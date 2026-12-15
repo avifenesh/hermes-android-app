@@ -1217,7 +1217,7 @@
     <string name="hub_no_matching_skills">Aucun skill correspondant</string>
     <string name="hub_no_matching_skills_discover">Essayez une autre catégorie, source ou recherche. Les skills installés sont dans « Installés ».</string>
     <string name="hub_no_matching_skills_body">Essayez une autre catégorie ou un autre mot.</string>
-    <string name="hub_installed_locally">Installé localement · à gérer dans « Extensions »</string>
+    <string name="hub_installed_locally">Installé localement</string>
     <string name="hub_scope_discover">Découvrir</string>
     <string name="hub_scope_installed">Installés</string>
     <string name="hub_status_installed">installé</string>
@@ -1249,7 +1249,6 @@
         <item quantity="other">Afficher %1$d résultats</item>
     </plurals>
     <string name="hub_uninstall">Désinstaller</string>
-    <string name="hub_manage_in_extensions">Gérer dans « Extensions »</string>
     <string name="hub_scan_policy_refuses">La règle d\'analyse de %1$s refuse ce skill. Aucune dérogation n\'est possible depuis le téléphone ; examinez-le sur la machine si nécessaire.</string>
     <string name="hub_files">Fichiers</string>
     <string name="hub_confirm_install">Installer %1$s ?</string>

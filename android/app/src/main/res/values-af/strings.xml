@@ -1042,7 +1042,7 @@
     <string name="hub_no_matching_skills">Geen ooreenstemmende vaardighede nie</string>
     <string name="hub_no_matching_skills_discover">Probeer \'n ander kategorie, bron of soektog. Geïnstalleerde vaardighede is in Geïnstalleer.</string>
     <string name="hub_no_matching_skills_body">Probeer \'n ander kategorie of soekwoord.</string>
-    <string name="hub_installed_locally">Plaaslik geïnstalleer · bestuur in Vaardighede &amp; inproppe</string>
+    <string name="hub_installed_locally">Plaaslik geïnstalleer</string>
     <string name="hub_scope_discover">Ontdek</string>
     <string name="hub_scope_installed">Geïnstalleer</string>
     <string name="hub_status_installed">geïnstalleer</string>
@@ -1073,7 +1073,6 @@
         <item quantity="other">Wys %1$d bevindings</item>
     </plurals>
     <string name="hub_uninstall">Deïnstalleer</string>
-    <string name="hub_manage_in_extensions">Bestuur in Vaardighede &amp; inproppe</string>
     <string name="hub_scan_policy_refuses">%1$s se skanderingsbeleid weier hierdie vaardigheid. Daar is geen oorskrywing vanaf die foon nie; hersien dit op die masjien as jy moet.</string>
     <string name="hub_files">Lêers</string>
     <string name="hub_confirm_install">Installeer %1$s?</string>
