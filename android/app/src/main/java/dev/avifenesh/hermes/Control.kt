@@ -741,12 +741,12 @@ private fun mcpStatus(st: String): String = when (st) {
 }
 
 @Composable
-fun SkillScreen(name: String) {
+fun SkillScreen(name: String, profile: String = "") {
     val p = P
     var d by remember { mutableStateOf<JSONObject?>(null) }
     var err by remember { mutableStateOf<String?>(null) }
     var rk by remember { mutableStateOf(0) }
-    LaunchedEffect(name, rk) { runCatching { d = Api.get("/v1/skill?name=" + Uri.encode(name)) }.onFailure { err = it.message } }
+    LaunchedEffect(name, profile, rk) { runCatching { d = Api.get(HubLogic.withProfile("/v1/skill?name=" + Uri.encode(name), profile)) }.onFailure { err = it.message } }
     val o = d
     val raw = o?.str("content").orEmpty()
     val body = if (raw.startsWith("---")) raw.substringAfter("\n---", raw).removePrefix("\n") else raw

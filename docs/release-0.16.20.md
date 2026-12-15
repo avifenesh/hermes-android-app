@@ -12,8 +12,9 @@ One interface cleanup on top of 0.16.19, for both the full app and Herms on Goog
 
 ## Server plugin
 
-No server behavior changes from 0.16.19 apart from the version. A gateway already on
-0.16.19 works with this app.
+Skill detail lookup now follows the Hub's selected profile. Requests without a profile keep
+their existing behavior. Deploy the complete matching `server/mobile/` and restart through
+the supported gateway control to enable this path.
 
 ## Herms on Google Play
 
@@ -30,13 +31,15 @@ sideload app on this page stays "Hermes" and can be installed next to it.
 | Version | `0.16.20` / versionCode `52` |
 | APK | `Hermes-0.16.20.apk` |
 | Bytes | `14886411` |
-| APK SHA-256 | `6d5e495d8d31a94fec3c249c2614e23fdf47a1b6b6a892f4b469d5e0c08db00c` |
+| APK SHA-256 | `e667d9d25aa7d52ac3255e5782ef4ae6d08273ff010c665ddc57a4311cef97c7` |
 | Signer SHA-256 | `cdd83d31e6ea91a853a973ed8647cb3a6f5408d1301b2e1e6d06a04bd33a27ee` |
 
 ## Executed focused verification
 
 - Full and Play JVM unit tests: 207 and 261 passed, zero failures or errors. Both
   release lint tasks passed. The signed full release APK built successfully.
+- Skills catalog integration: 2 passed, including a skill that exists only in another
+  profile; the default lookup stays separate and an unknown profile returns 404.
 - The Extensions screen was inspected on an Android 15 emulator in Night and Day
   themes against an isolated synthetic gateway: only Plugins and MCP are visible,
   Plugins is selected, and no Skills tab remains.
@@ -48,5 +51,5 @@ sideload app on this page stays "Hermes" and can be installed next to it.
   policy as expected; the successful release check used HTTPS without changing the app.
 
 These are focused checks, not physical-phone QA or a new Play submission. Install the
-complete matching `server/mobile/` and restart through the supported gateway control
-only when deploying the versioned plugin package.
+complete matching `server/mobile/` and restart through the supported gateway control to
+enable selected-profile skill details.

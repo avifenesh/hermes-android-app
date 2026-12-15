@@ -309,16 +309,22 @@ def skills_list() -> Dict[str, Any]:
     return {"skills": out}
 
 
-def skill_content(name: str) -> Optional[Dict[str, Any]]:
+def skill_content(name: str, profile: str = "") -> Optional[Dict[str, Any]]:
     """Raw SKILL.md through the agent's own resolver (frontmatter names, nested dirs, plugin:skill).
     ``skill_view`` itself never bumps usage; only the tool wrapper does."""
     from pathlib import Path
     from tools.skills_tool import skill_view
+    from hermes_constants import reset_hermes_home_override, set_hermes_home_override
+    from . import market
+    home = market._skill_home(market._profile(profile))
+    token = set_hermes_home_override(home)
     try:
         d = json.loads(skill_view(name, preprocess=False))
     except Exception as e:
         logger.debug("[mobile] skill_view failed: %s", e)
         return None
+    finally:
+        reset_hermes_home_override(token)
     if not d.get("success"):
         return None
     files: List[str] = []
@@ -707,7 +713,10 @@ def routes(r, ctl: Control, j) -> None:
         return j(await asyncio.to_thread(skills_list))
 
     async def h_skill(request):
-        d = await asyncio.to_thread(skill_content, request.query.get("name", ""))
+        try:
+            d = await asyncio.to_thread(skill_content, request.query.get("name", ""), request.query.get("profile", ""))
+        except ValueError as e:
+            return j({"error": str(e)}, 404)
         return j(d) if d else j({"error": "not found"}, 404)
 
     async def h_skill_toggle(request):

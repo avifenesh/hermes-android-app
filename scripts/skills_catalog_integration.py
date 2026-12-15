@@ -49,6 +49,29 @@ class SkillsCatalogIntegration(unittest.IsolatedAsyncioTestCase):
                 self.assertIn("usage", rows[name])
                 self.assertIn("provenance", rows[name])
 
+    async def test_skill_content_uses_selected_profile(self):
+        home = Path(_HOME.name)
+        name = "profile-only-fixture"
+        folder = home / "profiles" / "other" / "skills" / "fixtures" / name
+        folder.mkdir(parents=True)
+        folder.parents[2].joinpath("config.yaml").write_text("{}\n", encoding="utf-8")
+        folder.joinpath("SKILL.md").write_text(
+            f"---\nname: {name}\ndescription: Synthetic profile fixture.\\n---\\n\\n# Other profile\\n",
+            encoding="utf-8",
+        )
+        app = web.Application()
+        C.routes(app.router, None, lambda data, status=200: web.json_response(data, status=status))
+        async with TestClient(TestServer(app)) as client:
+            default = await client.get("/v1/skill", params={"name": name})
+            self.assertEqual(default.status, 404, await default.text())
+            selected = await client.get("/v1/skill", params={"name": name, "profile": "other"})
+            self.assertEqual(selected.status, 200, await selected.text())
+            body = await selected.json()
+            self.assertEqual(body["name"], name, body)
+            self.assertIn("# Other profile", body["content"], body)
+            missing = await client.get("/v1/skill", params={"name": name, "profile": "missing"})
+            self.assertEqual(missing.status, 404, await missing.text())
+
 
 if __name__ == "__main__":
     unittest.main(verbosity=2)
