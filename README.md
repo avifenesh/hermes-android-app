@@ -70,7 +70,7 @@ Before installation, verify the downloaded APK using `sha256sum` and Android SDK
 # Set APK to the file you downloaded. Compare this digest with its release checksum.
 APK=Hermes-0.16.20.apk
 printf '%s  %s\n' \
-  e667d9d25aa7d52ac3255e5782ef4ae6d08273ff010c665ddc57a4311cef97c7 "$APK" | sha256sum --check -
+  13590051f3841c9e09a47eb1fcf1520f0e47f39d244207e76b83be98c67b578b "$APK" | sha256sum --check -
 apksigner verify --verbose --print-certs "$APK"
 ```
 

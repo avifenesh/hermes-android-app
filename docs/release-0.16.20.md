@@ -30,8 +30,8 @@ sideload app on this page stays "Hermes" and can be installed next to it.
 | Package | `dev.avifenesh.hermes` |
 | Version | `0.16.20` / versionCode `52` |
 | APK | `Hermes-0.16.20.apk` |
-| Bytes | `14886411` |
-| APK SHA-256 | `e667d9d25aa7d52ac3255e5782ef4ae6d08273ff010c665ddc57a4311cef97c7` |
+| Bytes | `14886415` |
+| APK SHA-256 | `13590051f3841c9e09a47eb1fcf1520f0e47f39d244207e76b83be98c67b578b` |
 | Signer SHA-256 | `cdd83d31e6ea91a853a973ed8647cb3a6f5408d1301b2e1e6d06a04bd33a27ee` |
 
 ## Executed focused verification
